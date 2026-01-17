@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorBlue">#0000FF</color>
+    <color name="colorDarkBlue">#6FADC1</color>
+    <color name="colorGreen">#00FF00</color>
+    <color name="colorLightGray">#CCCCCC</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorRed">#FF0000</color>
+    <string name="app_name">Chat Service JmDNS</string>
+    <string name="chat_communication">Chat Communication</string>
+    <string name="connect">Connect</string>
+    <string name="conversations">Incoming Conversations</string>
+    <string name="discovered_services">Discovered Services</string>
+    <string name="message">Message</string>
+    <string name="register_service">Register Service</string>
+    <string name="send_message">Send Message</string>
+    <string name="service_port">Service Port</string>
+    <string name="start_service_discovery">Start Service Discovery</string>
+    <string name="stop_service_discovery">Stop Service Discovery</string>
+    <string name="unregister_service">Unregister Service</string>
+    <string name="view">View</string>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+</resources>

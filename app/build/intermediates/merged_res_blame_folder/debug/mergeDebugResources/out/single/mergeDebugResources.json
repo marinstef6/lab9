@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/drawable_frame_border_received_message.xml.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/drawable/frame_border_received_message.xml"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/drawable_frame_border.xml.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/drawable/frame_border.xml"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/drawable_frame_border_sent_message.xml.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/drawable/frame_border_sent_message.xml"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/layout_fragment_chat_network_service.xml.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/layout/fragment_chat_network_service.xml"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/layout_activity_chat.xml.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/layout_fragment_chat_conversation.xml.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/layout/fragment_chat_conversation.xml"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-debug-31:/layout_network_service.xml.flat",
+        "source": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-main-33:/layout/network_service.xml"
+    }
+]

@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "ro.pub.cs.systems.eim.lab09.chatservicejmdns.app-mergeDebugResources-29:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\marin\\.gradle\\caches\\transforms-4\\52d9a8a9685b57e8368e349449fca576\\transformed\\appcompat-1.6.1\\res\\values-ldltr-v21\\values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}
